@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "meteor",
+  "version": "${version}",
+  "name": "Meteor Impact Events",
+  "description": "Meteors streak across the sky and crash into the world, creating craters with valuable meteor ore!",
+  "authors": ["Orca"],
+  "contact": {
+    "discord": "https://discord.gg/ysVxjmAs"
+  },
+  "license": "MIT",
+  "icon": "assets/meteor/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.meteor.MeteorMod"],
+    "client": ["com.meteor.client.MeteorModClient"]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

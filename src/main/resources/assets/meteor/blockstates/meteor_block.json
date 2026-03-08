@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "meteor:block/meteor_block"
+    }
+  }
+}

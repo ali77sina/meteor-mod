@@ -1,0 +1,20 @@
+# Build output
+build/
+.gradle/
+out/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Fabric
+run/
+logs/
+
+# Temp folders
+compass_frames/
